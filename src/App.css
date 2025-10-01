@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.outer-container {
+  background-color: #25262c;
+  padding: 60px 30px;
+  height: 100%;
+}
+
+.inner-container {
+  background-color: #1b1c22;
+  padding: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+}
+
+.left-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+}
+
+.image-styles {
+  width: 70%;
+}
+
+.right-container {
+  background-color: #25262c;
+  border: 1px solid #334155;
+  border-radius: 5px;
+  height: 100%;
+  width: 50%;
+}
+
+.textarea-styles {
+  height: 310px;
+  width: 100%;
+  background-color: #25262c;
+  color: white;
+}
+
+h1 {
+  margin: 0;
+}
+
+.icons-container {
+  padding: 5px;
+  color: white;
+}
